@@ -1,0 +1,55 @@
+{
+  "name": "rrf-bm25+dense-gemma+splade",
+  "dataset": "beir/msmarco/dev",
+  "num_docs": 8841823,
+  "systems": [
+    "bm25",
+    "dense-gemma",
+    "splade"
+  ],
+  "depth": 10,
+  "rrf_k": 60,
+  "run_depth": 1000,
+  "runs": {
+    "bm25": {
+      "path": "beir_msmarco_dev/full/8841823/bm25.run.gz",
+      "sha1": "95898bb032e017231ceaa93813fa0aaed0e9f30b"
+    },
+    "dense-gemma": {
+      "path": "beir_msmarco_dev/full/8841823/dense-gemma.run.gz",
+      "sha1": "926b7641c553c4477926df7161a094052f7867cf"
+    },
+    "splade": {
+      "path": "beir_msmarco_dev/full/8841823/splade.run.gz",
+      "sha1": "a8607c30b0c0f7a2ab8d2904046d596349903019"
+    }
+  },
+  "num_queries": 6980,
+  "num_relevant_docs": 7433,
+  "num_distractors": 64427,
+  "num_distractors_not_relevant_to_any_query": 64331,
+  "distractor_pairs": {
+    "judged_non_relevant": 0,
+    "unjudged": 65157
+  },
+  "core_size": 71764,
+  "fused_recall_at_10": 0.6360434574976123,
+  "per_system": {
+    "bm25": {
+      "distractor_pairs_in_own_top_depth": 27180,
+      "distractor_pairs_only_in_own_top_depth": 7013,
+      "recall_at_10": 0.38094555873925506
+    },
+    "dense-gemma": {
+      "distractor_pairs_in_own_top_depth": 37338,
+      "distractor_pairs_only_in_own_top_depth": 7143,
+      "recall_at_10": 0.5915950334288445
+    },
+    "splade": {
+      "distractor_pairs_in_own_top_depth": 39497,
+      "distractor_pairs_only_in_own_top_depth": 7522,
+      "recall_at_10": 0.6898638968481374
+    }
+  },
+  "created": "2026-09-16T14:46:04+00:00"
+}

@@ -1,0 +1,37 @@
+\begin{table}[t]
+\centering
+\caption{Results on core/document (subsampled index sizes are the dataset's own predefined corpora). For the dense models, $d$ is the number of dimensions, $q$ the bits per dimension, and 1$\times$--16$\times$ the resulting index compression; compressed configurations are shaded gray. $^{\dagger}$Trained on MS~MARCO~v1; $^{\ddagger}$distilled from a model trained on MS~MARCO.}
+\label{tab:results-core-document}
+\ifdefined\ReproValueColWidth\else\newlength\ReproValueColWidth\fi
+\settowidth\ReproValueColWidth{100M}
+\newcolumntype{V}{>{\centering\arraybackslash}p{\ReproValueColWidth}}
+\ifdefined\ReproNameGap\else\newlength\ReproNameGap\setlength\ReproNameGap{10pt}\fi
+\begin{NiceTabular}{l@{\hspace{\ReproNameGap}}>{\scriptsize}r@{\hspace{3pt}}>{\scriptsize}r@{\hspace{3pt}}>{\scriptsize}rp{2mm}>{\centering\arraybackslash}p{\ReproValueColWidth}>{\centering\arraybackslash}p{\ReproValueColWidth}>{\centering\arraybackslash}p{\ReproValueColWidth}>{\centering\arraybackslash}p{\ReproValueColWidth}p{2mm}>{\centering\arraybackslash}p{\ReproValueColWidth}>{\centering\arraybackslash}p{\ReproValueColWidth}>{\centering\arraybackslash}p{\ReproValueColWidth}>{\centering\arraybackslash}p{\ReproValueColWidth}p{2mm}>{\centering\arraybackslash}p{\ReproValueColWidth}>{\centering\arraybackslash}p{\ReproValueColWidth}>{\centering\arraybackslash}p{\ReproValueColWidth}>{\centering\arraybackslash}p{\ReproValueColWidth}}
+\CodeBefore
+\rectanglecolor{gray!10}{8-2}{10-19}
+\rectanglecolor{gray!10}{12-2}{14-19}
+\Body
+\toprule
+\multicolumn{2}{c@{\hspace{3pt}}}{\multirow{2}{*}{Model}} & \multicolumn{1}{@{}c@{\hspace{3pt}}}{\multirow{2}{*}{$d$}} & \multicolumn{1}{@{}c}{\multirow{2}{*}{$q$}} &  & \multicolumn{4}{c}{MRR@10} &  & \multicolumn{4}{c}{nDCG@10} &  & \multicolumn{4}{c}{R@100} \\
+\cmidrule(lr){6-9}\cmidrule(lr){11-14}\cmidrule(lr){16-19}
+ &  &  &  &  & \multicolumn{1}{c}{10k} & \multicolumn{1}{c}{100k} & \multicolumn{1}{c}{1M} & \multicolumn{1}{c}{10M} &  & \multicolumn{1}{c}{10k} & \multicolumn{1}{c}{100k} & \multicolumn{1}{c}{1M} & \multicolumn{1}{c}{10M} &  & \multicolumn{1}{c}{10k} & \multicolumn{1}{c}{100k} & \multicolumn{1}{c}{1M} & \multicolumn{1}{c}{10M} \\
+\midrule
+\multicolumn{5}{l}{BM25 {\scriptsize (Terrier)}} & 48.7 & 50.9 & 48.5 & 44.7 &  & 24.8 & 25.7 & 22.5 & 18.9 &  & 73.6 & 66.7 & 52.7 & 33.8 \\
+\multicolumn{5}{l}{{\scriptsize (Elasticsearch)}} & 51.8 & 52.3 & 49.2 & 42.5 &  & 25.6 & 25.6 & 23.1 & 17.5 &  & 75.1 & 66.2 & 51.6 & 36.0 \\
+\midrule
+\multicolumn{5}{l}{SPLADE v3$^{\dagger}$} & 53.1 & 53.1 & 52.2 & 46.5 &  & 22.9 & 22.9 & 21.5 & 18.2 &  & 73.1 & 59.8 & 44.2 & 30.9 \\
+\midrule
+\multicolumn{5}{l}{SBERT {\scriptsize (d=768)}$^{\dagger}$} & 40.0 & 38.3 & 35.3 & 24.9 &  & 16.1 & 14.9 & 12.9 & 8.7 &  & 64.5 & 50.5 & 34.5 & 19.1 \\
+\midrule
+\multirow{4}{*}{\rotatebox[origin=c]{90}{Gemma}} & 1$\times$ & 768 & 16 &  & 53.3 & 52.9 & 51.7 & 46.9 &  & 26.0 & 25.3 & 23.6 & 18.8 &  & 83.5 & 70.7 & 55.5 & 38.4 \\
+ & 3$\times$ & 256 & 16 &  & 54.0 & 52.9 & 51.4 & 44.1 &  & 25.6 & 25.2 & 23.0 & 18.2 &  & 79.6 & 67.8 & 52.4 & 34.5 \\
+ & 6$\times$ & 128 & 16 &  & 52.1 & 50.9 & 49.0 & 42.5 &  & 24.4 & 23.2 & 21.7 & 17.0 &  & 76.5 & 63.8 & 46.9 & 28.4 \\
+ & 16$\times$ & 768 & 1 &  & 63.8 & 63.3 & 59.8 & 48.1 &  & 27.2 & 26.8 & 24.3 & 18.1 &  & 78.4 & 64.7 & 50.5 & 31.6 \\
+\midrule
+\multirow{4}{*}{\rotatebox[origin=c]{90}{Jina v5$^{\ddagger}$}} & 1$\times$ & 768 & 16 &  & 61.8 & 61.6 & 59.6 & 53.2 &  & 28.8 & 28.5 & 26.6 & 20.9 &  & 84.0 & 71.6 & 54.9 & 41.6 \\
+ & 3$\times$ & 256 & 16 &  & 64.8 & 63.9 & 62.1 & 51.1 &  & 28.9 & 28.0 & 26.2 & 21.2 &  & 82.0 & 69.8 & 52.9 & 36.2 \\
+ & 6$\times$ & 128 & 16 &  & 59.4 & 56.8 & 54.4 & 46.6 &  & 27.3 & 25.5 & 23.1 & 18.1 &  & 78.7 & 65.5 & 47.5 & 29.5 \\
+ & 16$\times$ & 768 & 1 &  & 62.3 & 62.2 & 60.2 & 51.2 &  & 27.3 & 26.8 & 24.4 & 19.1 &  & 80.5 & 67.5 & 52.0 & 37.8 \\
+\bottomrule
+\end{NiceTabular}
+\end{table}

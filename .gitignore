@@ -1,0 +1,15 @@
+# Large artifacts (see README.md, "Disk space") -- kept out of the repository.
+data/
+embed/
+bulk/
+/random_noise/
+runs/
+logs/
+container/*.sif
+.env
+*.lock
+!poetry.lock
+__pycache__/
+*.pyc
+# Local agent and tool state
+.claude/

@@ -1,0 +1,27 @@
+\begin{table}[t]
+\centering
+\caption{Index size (GB), energy to build the index (kWh), and effectiveness (\%) on the largest CoRE corpora. Inverted indexes are measured on disk. The size of a dense index follows from the number of documents, the number of dimensions~$d$, and the bits per dimension; its energy is that of encoding, shared by all configurations of a model.}
+\label{tab:cost}
+\ifdefined\ReproCostColWidth\else\newlength\ReproCostColWidth\fi
+\settowidth\ReproCostColWidth{nDCG@10}
+\begin{tabular}{lp{2mm}>{\centering\arraybackslash}p{\ReproCostColWidth}>{\centering\arraybackslash}p{\ReproCostColWidth}>{\centering\arraybackslash}p{\ReproCostColWidth}>{\centering\arraybackslash}p{\ReproCostColWidth}p{2mm}>{\centering\arraybackslash}p{\ReproCostColWidth}>{\centering\arraybackslash}p{\ReproCostColWidth}>{\centering\arraybackslash}p{\ReproCostColWidth}>{\centering\arraybackslash}p{\ReproCostColWidth}}
+\toprule
+\multicolumn{1}{c}{\multirow{2}{*}{Model}} &  & \multicolumn{4}{c}{CoRE Passage (100M)} &  & \multicolumn{4}{c}{CoRE Document (10M)} \\
+\cmidrule(lr){3-6}\cmidrule(lr){8-11}
+ &  & \multicolumn{1}{c}{GB} & \multicolumn{1}{c}{kWh} & \multicolumn{1}{c}{nDCG@10} & \multicolumn{1}{c}{R@1000} &  & \multicolumn{1}{c}{GB} & \multicolumn{1}{c}{kWh} & \multicolumn{1}{c}{nDCG@10} & \multicolumn{1}{c}{R@1000} \\
+\midrule
+BM25 {\scriptsize (Terrier)} &  & 13.9 & 0.12 & 9.1 & 52.3 &  & 9.9 & 0.09 & 18.9 & 57.8 \\
+{\scriptsize (Elasticsearch)} &  & 12.5 & 0.03 & 8.0 & 40.8 &  & 30.8 & 0.02 & 17.5 & 58.0 \\
+\midrule
+SPLADE v3 &  & 170.8 & 7.7 & 22.2 & 75.2 &  & 18.2 & 1.2 & 18.2 & 49.3 \\
+\midrule
+SBERT {\scriptsize ($d = 768$, 16 bit)} &  & 153.6 & 1.6 & 14.4 & 50.2 &  & 15.4 & 0.89 & 8.7 & 35.3 \\
+\midrule
+Gemma {\scriptsize ($d = 768$, 16 bit)} &  & 153.6 & 7.1 & 26.2 & 78.8 &  & 15.4 & 13.2 & 18.8 & 59.3 \\
+{\scriptsize ($d = 128$, 16 bit)} &  & 25.6 & 7.1 & 22.0 & 64.5 &  & 2.6 & 13.2 & 17.0 & 51.6 \\
+{\scriptsize ($d = 768$, 1 bit)} &  & 9.6 & 7.1 & 23.1 & 71.4 &  & 1.0 & 13.2 & 18.1 & 54.4 \\
+\midrule
+Jina v5 {\scriptsize ($d = 768$, 16 bit)} &  & 153.6 & 9.6 & 25.7 & 77.8 &  & 15.4 & 89.7 & 20.9 & 59.5 \\
+\bottomrule
+\end{tabular}
+\end{table}

@@ -1,0 +1,39 @@
+\begin{table}[t]
+\centering
+\caption{Results on CoRE Passage (left) and Document (right). For the dense models, $d$ is the number of dimensions, $q$ the bits per dimension, and 1$\times$--16$\times$ the resulting index compression; compressed configurations are shaded gray. Best value per column in bold, second best underlined. $^{\scriptscriptstyle\blacktriangle}$/$^{\scriptscriptstyle\blacktriangledown}$: significantly better/worse than BM25 (Terrier) on the full corpus (paired $t$-test, Holm-corrected, $p < 0.05$). $^{\dagger}$Trained on MS~MARCO~v1; $^{\ddagger}$distilled from a model trained on MS~MARCO (Section~\ref{sec:limitations}).}
+\label{tab:results-combined-core-passage-core-document}
+\ifdefined\ReproValueColWidth\else\newlength\ReproValueColWidth\fi
+\settowidth\ReproValueColWidth{100M}
+\newcolumntype{V}{>{\centering\arraybackslash}p{\ReproValueColWidth}}
+\ifdefined\ReproNameGap\else\newlength\ReproNameGap\setlength\ReproNameGap{10pt}\fi
+\begin{NiceTabular}{l@{\hspace{\ReproNameGap}}>{\scriptsize}r@{\hspace{3pt}}>{\scriptsize}r@{\hspace{3pt}}>{\scriptsize}rp{2mm}>{\centering\arraybackslash}p{\ReproValueColWidth}>{\centering\arraybackslash}p{\ReproValueColWidth}>{\centering\arraybackslash}p{\ReproValueColWidth}p{2mm}>{\centering\arraybackslash}p{\ReproValueColWidth}>{\centering\arraybackslash}p{\ReproValueColWidth}>{\centering\arraybackslash}p{\ReproValueColWidth}p{2mm}>{\centering\arraybackslash}p{\ReproValueColWidth}>{\centering\arraybackslash}p{\ReproValueColWidth}>{\centering\arraybackslash}p{\ReproValueColWidth}p{2mm}>{\centering\arraybackslash}p{\ReproValueColWidth}>{\centering\arraybackslash}p{\ReproValueColWidth}>{\centering\arraybackslash}p{\ReproValueColWidth}p{2mm}>{\centering\arraybackslash}p{\ReproValueColWidth}>{\centering\arraybackslash}p{\ReproValueColWidth}>{\centering\arraybackslash}p{\ReproValueColWidth}p{2mm}>{\centering\arraybackslash}p{\ReproValueColWidth}>{\centering\arraybackslash}p{\ReproValueColWidth}>{\centering\arraybackslash}p{\ReproValueColWidth}}
+\CodeBefore
+\rectanglecolor{gray!10}{9-2}{11-28}
+\rectanglecolor{gray!10}{13-2}{15-28}
+\Body
+\toprule
+\multicolumn{2}{c@{\hspace{3pt}}}{\multirow{3}{*}{Model}} & \multicolumn{1}{@{}c@{\hspace{3pt}}}{\multirow{3}{*}{$d$}} & \multicolumn{1}{@{}c}{\multirow{3}{*}{$q$}} &  & \multicolumn{11}{c}{CoRE Passage} &  & \multicolumn{11}{c}{CoRE Document} \\
+\cmidrule(lr){6-16}\cmidrule(lr){18-28}
+ &  &  &  &  & \multicolumn{3}{c}{nDCG@10} &  & \multicolumn{3}{c}{R@100} &  & \multicolumn{3}{c}{R@1000} &  & \multicolumn{3}{c}{nDCG@10} &  & \multicolumn{3}{c}{R@100} &  & \multicolumn{3}{c}{R@1000} \\
+\cmidrule(lr){6-8}\cmidrule(lr){10-12}\cmidrule(lr){14-16}\cmidrule(lr){18-20}\cmidrule(lr){22-24}\cmidrule(lr){26-28}
+ &  &  &  &  & \multicolumn{1}{c}{10k} & \multicolumn{1}{c}{1M} & \multicolumn{1}{c}{100M} &  & \multicolumn{1}{c}{10k} & \multicolumn{1}{c}{1M} & \multicolumn{1}{c}{100M} &  & \multicolumn{1}{c}{10k} & \multicolumn{1}{c}{1M} & \multicolumn{1}{c}{100M} &  & \multicolumn{1}{c}{10k} & \multicolumn{1}{c}{1M} & \multicolumn{1}{c}{10M} &  & \multicolumn{1}{c}{10k} & \multicolumn{1}{c}{1M} & \multicolumn{1}{c}{10M} &  & \multicolumn{1}{c}{10k} & \multicolumn{1}{c}{1M} & \multicolumn{1}{c}{10M} \\
+\midrule
+\multicolumn{5}{l}{BM25 {\scriptsize (Terrier)}} & 8.3 & 9.5 & 9.1 &  & 68.5 & 57.2 & 28.2 &  & 94.2 & 80.6 & 52.3 &  & 24.8 & 22.5 & 18.9 &  & 73.6 & 52.7 & 33.8 &  & 93.6 & 76.0 & 57.8 \\
+\multicolumn{5}{l}{{\scriptsize (Elasticsearch)}} & 10.2 & 10.1 & 8.0 &  & 61.8 & 47.5 & 22.2\rlap{$^{\scriptscriptstyle\blacktriangledown}$} &  & 87.4 & 70.8 & 40.8\rlap{$^{\scriptscriptstyle\blacktriangledown}$} &  & 25.6 & 23.1 & 17.5 &  & 75.1 & 51.6 & 36.0 &  & 92.0 & 75.8 & 58.0 \\
+\midrule
+\multicolumn{5}{l}{SPLADE v3$^{\dagger}$} & 22.2 & 22.2 & 22.2\rlap{$^{\scriptscriptstyle\blacktriangle}$} &  & 73.4 & 68.3 & \textbf{54.2}\rlap{$^{\scriptscriptstyle\blacktriangle}$} &  & 99.2 & 95.1 & 75.2\rlap{$^{\scriptscriptstyle\blacktriangle}$} &  & 22.9 & 21.5 & 18.2 &  & 73.1 & 44.2 & 30.9 &  & 93.3 & 67.8 & 49.3 \\
+\midrule
+\multicolumn{5}{l}{SBERT {\scriptsize (d=768)}$^{\dagger}$} & 18.7 & 18.5 & 14.4\rlap{$^{\scriptscriptstyle\blacktriangle}$} &  & 74.2 & 56.5 & 29.7 &  & 97.5 & 82.6 & 50.2 &  & 16.1 & 12.9 & 8.7\rlap{$^{\scriptscriptstyle\blacktriangledown}$} &  & 64.5 & 34.5 & 19.1\rlap{$^{\scriptscriptstyle\blacktriangledown}$} &  & 85.8 & 55.6 & 35.3\rlap{$^{\scriptscriptstyle\blacktriangledown}$} \\
+\midrule
+\multirow{4}{*}{\rotatebox[origin=c]{90}{Gemma}} & 1$\times$ & 768 & 16 &  & \textbf{27.4} & \textbf{27.4} & \textbf{26.2}\rlap{$^{\scriptscriptstyle\blacktriangle}$} &  & 86.0 & \textbf{80.3} & 52.0\rlap{$^{\scriptscriptstyle\blacktriangle}$} &  & \textbf{100.} & \underline{96.5} & \textbf{78.8}\rlap{$^{\scriptscriptstyle\blacktriangle}$} &  & 26.0 & 23.6 & 18.8 &  & \underline{83.5} & \textbf{55.5} & \underline{38.4} &  & 94.7 & \underline{76.9} & \underline{59.3} \\
+ & 3$\times$ & 256 & 16 &  & \underline{27.3} & \underline{27.2} & 25.3 &  & \textbf{86.3} & 74.6 & 45.4 &  & \underline{99.5} & 96.0 & 71.7 &  & 25.6 & 23.0 & 18.2 &  & 79.6 & 52.4 & 34.5 &  & 93.6 & 74.4 & 56.9 \\
+ & 6$\times$ & 128 & 16 &  & 24.6 & 24.4 & 22.0 &  & 85.2 & 73.1 & 40.5 &  & 99.1 & 92.3 & 64.5 &  & 24.4 & 21.7 & 17.0 &  & 76.5 & 46.9 & 28.4 &  & 93.1 & 69.8 & 51.6 \\
+ & 16$\times$ & 768 & 1 &  & 25.8 & 25.8 & 23.1 &  & 85.8 & 73.7 & 44.9 &  & \textbf{100.} & 96.0 & 71.4 &  & 27.2 & 24.3 & 18.1 &  & 78.4 & 50.5 & 31.6 &  & 92.4 & 73.6 & 54.4 \\
+\midrule
+\multirow{4}{*}{\rotatebox[origin=c]{90}{Jina v5$^{\ddagger}$}} & 1$\times$ & 768 & 16 &  & 26.4 & 26.4 & \underline{25.7}\rlap{$^{\scriptscriptstyle\blacktriangle}$} &  & 85.4 & \underline{76.9} & \underline{52.8}\rlap{$^{\scriptscriptstyle\blacktriangle}$} &  & \textbf{100.} & 96.0 & \underline{77.8}\rlap{$^{\scriptscriptstyle\blacktriangle}$} &  & \underline{28.8} & \textbf{26.6} & \underline{20.9} &  & \textbf{84.0} & \underline{54.9} & \textbf{41.6} &  & \textbf{96.2} & \textbf{78.7} & \textbf{59.5} \\
+ & 3$\times$ & 256 & 16 &  & 25.0 & 25.0 & 24.3 &  & 84.5 & 76.3 & 49.5 &  & \textbf{100.} & 96.3 & 73.5 &  & \textbf{28.9} & \underline{26.2} & \textbf{21.2} &  & 82.0 & 52.9 & 36.2 &  & 94.9 & 76.5 & 57.5 \\
+ & 6$\times$ & 128 & 16 &  & 25.2 & 24.8 & 23.2 &  & 84.8 & 70.9 & 43.1 &  & \underline{99.5} & 95.1 & 67.1 &  & 27.3 & 23.1 & 18.1 &  & 78.7 & 47.5 & 29.5 &  & 94.7 & 71.8 & 49.6 \\
+ & 16$\times$ & 768 & 1 &  & 26.6 & 26.6 & 23.9 &  & \underline{86.2} & 74.5 & 48.3 &  & \textbf{100.} & \textbf{96.9} & 72.3 &  & 27.3 & 24.4 & 19.1 &  & 80.5 & 52.0 & 37.8 &  & \underline{95.1} & 76.0 & 56.7 \\
+\bottomrule
+\end{NiceTabular}
+\end{table}

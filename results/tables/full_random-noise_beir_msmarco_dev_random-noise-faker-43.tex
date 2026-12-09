@@ -1,0 +1,37 @@
+\begin{table}[t]
+\centering
+\caption{Results on random-noise/beir\_msmarco\_dev/random-noise-faker-43. For the dense models, $d$ is the number of dimensions, $q$ the bits per dimension, and 1$\times$--16$\times$ the resulting index compression; compressed configurations are shaded gray. $^{*}$Trained on this dataset's training split (MS~MARCO~v1); $^{\ddagger}$distilled from a model trained on MS~MARCO.}
+\label{tab:results-random-noise-beir_msmarco_dev-random-noise-faker-43}
+\ifdefined\ReproValueColWidth\else\newlength\ReproValueColWidth\fi
+\settowidth\ReproValueColWidth{100M}
+\newcolumntype{V}{>{\centering\arraybackslash}p{\ReproValueColWidth}}
+\ifdefined\ReproNameGap\else\newlength\ReproNameGap\setlength\ReproNameGap{10pt}\fi
+\begin{NiceTabular}{l@{\hspace{\ReproNameGap}}>{\scriptsize}r@{\hspace{3pt}}>{\scriptsize}r@{\hspace{3pt}}>{\scriptsize}rp{2mm}>{\centering\arraybackslash}p{\ReproValueColWidth}>{\centering\arraybackslash}p{\ReproValueColWidth}>{\centering\arraybackslash}p{\ReproValueColWidth}>{\centering\arraybackslash}p{\ReproValueColWidth}>{\centering\arraybackslash}p{\ReproValueColWidth}p{2mm}>{\centering\arraybackslash}p{\ReproValueColWidth}>{\centering\arraybackslash}p{\ReproValueColWidth}>{\centering\arraybackslash}p{\ReproValueColWidth}>{\centering\arraybackslash}p{\ReproValueColWidth}>{\centering\arraybackslash}p{\ReproValueColWidth}p{2mm}>{\centering\arraybackslash}p{\ReproValueColWidth}>{\centering\arraybackslash}p{\ReproValueColWidth}>{\centering\arraybackslash}p{\ReproValueColWidth}>{\centering\arraybackslash}p{\ReproValueColWidth}>{\centering\arraybackslash}p{\ReproValueColWidth}}
+\CodeBefore
+\rectanglecolor{gray!10}{8-2}{10-22}
+\rectanglecolor{gray!10}{12-2}{14-22}
+\Body
+\toprule
+\multicolumn{2}{c@{\hspace{3pt}}}{\multirow{2}{*}{Model}} & \multicolumn{1}{@{}c@{\hspace{3pt}}}{\multirow{2}{*}{$d$}} & \multicolumn{1}{@{}c}{\multirow{2}{*}{$q$}} &  & \multicolumn{5}{c}{MRR@10} &  & \multicolumn{5}{c}{nDCG@10} &  & \multicolumn{5}{c}{R@100} \\
+\cmidrule(lr){6-10}\cmidrule(lr){12-16}\cmidrule(lr){18-22}
+ &  &  &  &  & \multicolumn{1}{c}{10k} & \multicolumn{1}{c}{100k} & \multicolumn{1}{c}{1M} & \multicolumn{1}{c}{10M} & \multicolumn{1}{c}{100M} &  & \multicolumn{1}{c}{10k} & \multicolumn{1}{c}{100k} & \multicolumn{1}{c}{1M} & \multicolumn{1}{c}{10M} & \multicolumn{1}{c}{100M} &  & \multicolumn{1}{c}{10k} & \multicolumn{1}{c}{100k} & \multicolumn{1}{c}{1M} & \multicolumn{1}{c}{10M} & \multicolumn{1}{c}{100M} \\
+\midrule
+\multicolumn{5}{l}{BM25 {\scriptsize (Terrier)}} & 85.7 & 84.1 & 83.1 & 82.1 & 81.2 &  & 87.7 & 86.2 & 85.2 & 84.3 & 83.4 &  & 98.0 & 96.8 & 95.7 & 95.1 & 94.6 \\
+\multicolumn{5}{l}{{\scriptsize (Elasticsearch)}} & 81.2 & 79.2 & 77.5 & 76.2 & 75.0 &  & 83.4 & 81.4 & 79.7 & 78.4 & 77.3 &  & 95.9 & 94.7 & 94.0 & 93.4 & 92.7 \\
+\midrule
+\multicolumn{5}{l}{SPLADE v3$^{*}$} & 97.4 & 97.4 & 97.2 & 97.1 & 96.8 &  & 97.9 & 97.9 & 97.7 & 97.6 & 97.2 &  & 100.0 & 99.9 & 99.8 & 99.6 & 99.4 \\
+\midrule
+\multicolumn{5}{l}{SBERT {\scriptsize (d=768)}$^{*}$} & 92.3 & 92.2 & 91.8 & 91.0 & 89.6 &  & 93.5 & 93.3 & 92.9 & 92.0 & 90.6 &  & 99.6 & 99.3 & 98.7 & 97.9 & 96.6 \\
+\midrule
+\multirow{4}{*}{\rotatebox[origin=c]{90}{Gemma}} & 1$\times$ & 768 & 16 &  & 96.7 & 96.7 & 96.6 & 96.5 & 96.3 &  & 97.4 & 97.4 & 97.3 & 97.2 & 96.9 &  & 100.0 & 99.9 & 99.9 & 99.8 & 99.7 \\
+ & 3$\times$ & 256 & 16 &  & 95.8 & 95.7 & 95.5 & 95.1 & 94.6 &  & 96.7 & 96.5 & 96.3 & 95.9 & 95.4 &  & 99.9 & 99.8 & 99.6 & 99.3 & 98.9 \\
+ & 6$\times$ & 128 & 16 &  & 94.3 & 93.9 & 93.4 & 92.4 & 90.9 &  & 95.4 & 94.9 & 94.3 & 93.3 & 91.8 &  & 99.6 & 99.4 & 98.8 & 97.9 & 96.9 \\
+ & 16$\times$ & 768 & 1 &  & 95.3 & 95.3 & 95.2 & 95.0 & 94.6 &  & 96.3 & 96.3 & 96.1 & 95.9 & 95.3 &  & 99.9 & 99.9 & 99.7 & 99.6 & 99.2 \\
+\midrule
+\multirow{4}{*}{\rotatebox[origin=c]{90}{Jina v5$^{\ddagger}$}} & 1$\times$ & 768 & 16 &  & 97.0 & 97.0 & 96.8 & 96.6 & 96.1 &  & 97.7 & 97.6 & 97.5 & 97.2 & 96.8 &  & 100.0 & 99.9 & 99.9 & 99.7 & 99.5 \\
+ & 3$\times$ & 256 & 16 &  & 96.5 & 96.2 & 95.9 & 95.3 & 94.5 &  & 97.2 & 96.9 & 96.6 & 96.0 & 95.2 &  & 100.0 & 99.8 & 99.6 & 99.2 & 98.7 \\
+ & 6$\times$ & 128 & 16 &  & 95.6 & 95.1 & 94.2 & 93.0 & 91.5 &  & 96.4 & 95.9 & 95.1 & 93.8 & 92.2 &  & 99.8 & 99.5 & 99.0 & 98.1 & 97.0 \\
+ & 16$\times$ & 768 & 1 &  & 96.3 & 96.2 & 96.0 & 95.6 & 94.7 &  & 97.1 & 97.0 & 96.8 & 96.3 & 95.4 &  & 100.0 & 99.9 & 99.7 & 99.5 & 99.1 \\
+\bottomrule
+\end{NiceTabular}
+\end{table}

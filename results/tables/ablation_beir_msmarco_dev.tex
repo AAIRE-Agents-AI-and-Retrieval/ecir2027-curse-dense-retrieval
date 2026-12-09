@@ -1,0 +1,28 @@
+\begin{table}[h]
+\centering
+\caption{Random vs.\ pooled corpus subsampling on MRR@10 (in \%) for MS MARCO v1. Rows marked \emph{original} are taken from Table~1 of the original study~\cite{Reimers2021}.}
+\label{tab:ablation-random-vs-pooled-msmarco-dev}
+\ifdefined\ReproAblationColWidth\else\newlength\ReproAblationColWidth\fi
+\settowidth\ReproAblationColWidth{100M}
+\addtolength\ReproAblationColWidth{2mm}
+\ifdefined\ReproHalfSpacerWidth\else\newlength\ReproHalfSpacerWidth\fi
+\setlength\ReproHalfSpacerWidth{1mm}
+\addtolength\ReproHalfSpacerWidth{\tabcolsep}
+\begin{NiceTabular}{l@{}p{\ReproHalfSpacerWidth}@{}@{}p{\ReproHalfSpacerWidth}@{}>{\centering\arraybackslash}p{\ReproAblationColWidth}>{\centering\arraybackslash}p{\ReproAblationColWidth}>{\centering\arraybackslash}p{\ReproAblationColWidth}@{}p{\ReproHalfSpacerWidth}@{}@{}p{\ReproHalfSpacerWidth}@{}>{\centering\arraybackslash}p{\ReproAblationColWidth}>{\centering\arraybackslash}p{\ReproAblationColWidth}@{}p{\ReproHalfSpacerWidth}@{}@{}p{\ReproHalfSpacerWidth}@{}>{\centering\arraybackslash}p{\ReproAblationColWidth}@{}p{\ReproHalfSpacerWidth}@{}}
+\CodeBefore
+\rectanglecolor{gray!20}{1-3}{6-7}
+\rectanglecolor{gray!20}{1-12}{6-14}
+\Body
+\toprule
+\multicolumn{1}{c}{\multirow{2}{*}{Model}} &  &  & \multicolumn{3}{c}{Random} &  &  & \multicolumn{2}{c}{Pooled} &  &  & \multicolumn{1}{c}{Full} &  \\
+\cmidrule(lr){4-6}\cmidrule(lr){9-10}\cmidrule(lr){13-13}
+ &  &  & \multicolumn{1}{c}{10k} & \multicolumn{1}{c}{100k} & \multicolumn{1}{c}{1M} &  &  & \multicolumn{1}{c}{100k} & \multicolumn{1}{c}{1M} &  &  & \multicolumn{1}{c}{8.8M} &  \\
+\midrule
+BM25 {\scriptsize (Elasticsearch)} &  &  & 79.86 & 63.72 & 40.03 &  &  & 25.74 & 22.42 &  &  & 17.58 &  \\
+\quad{\scriptsize\emph{original}} &  &  & {\scriptsize 79.93} & {\scriptsize 63.88} & {\scriptsize 40.14} &  &  & {\scriptsize --} & {\scriptsize --} &  &  & {\scriptsize 17.56} &  \\
+\midrule
+SBERT {\scriptsize (d=768)} &  &  & 91.44 & 79.37 & 55.99 &  &  & 38.84 & 35.37 &  &  & 28.54 &  \\
+\quad{\scriptsize\emph{original}} &  &  & {\scriptsize 91.48} & {\scriptsize 79.42} & {\scriptsize 56.05} &  &  & {\scriptsize --} & {\scriptsize --} &  &  & {\scriptsize 28.55} &  \\
+\bottomrule
+\end{NiceTabular}
+\end{table}

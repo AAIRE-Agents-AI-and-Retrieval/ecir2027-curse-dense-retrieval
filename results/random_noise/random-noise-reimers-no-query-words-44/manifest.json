@@ -1,0 +1,30 @@
+{
+  "name": "random-noise-reimers-no-query-words-44",
+  "dataset_id": "random-noise/beir_msmarco_dev/random-noise-reimers-no-query-words-44",
+  "source_dataset": "beir/msmarco/dev",
+  "generator": "reimers-no-query-words",
+  "seed": 44,
+  "target_docs": 100000000,
+  "num_relevant_docs": 7433,
+  "num_noise_docs": 99992567,
+  "num_docs": 100000000,
+  "noise_length": {
+    "unit": "characters",
+    "min": 20,
+    "max": 150,
+    "distribution": "uniform"
+  },
+  "created": "2026-09-26T10:16:05+00:00",
+  "excluded_query_words": {
+    "source": "every query of beir/msmarco/dev: maximal a-z runs of the lowercased text, plus their Porter stems (Terrier's PorterStemmer)",
+    "num_words": 9342,
+    "num_stems": 7732,
+    "words_file": "excluded_query_words.txt",
+    "stems_file": "excluded_query_stems.txt",
+    "passages_drawn": 123389833,
+    "passages_rejected_by_word": 22654772,
+    "passages_rejected_by_stem_only": 742494,
+    "rejection_rate": 0.1896206958963953,
+    "accepted_mean_chars": 82.79783824331662
+  }
+}

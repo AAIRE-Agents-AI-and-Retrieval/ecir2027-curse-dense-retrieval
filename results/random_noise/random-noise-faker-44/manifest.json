@@ -1,0 +1,20 @@
+{
+  "name": "random-noise-faker-44",
+  "dataset_id": "random-noise/beir_msmarco_dev/random-noise-faker-44",
+  "source_dataset": "beir/msmarco/dev",
+  "generator": "faker",
+  "seed": 44,
+  "target_docs": 100000000,
+  "num_relevant_docs": 7433,
+  "num_noise_docs": 99992567,
+  "num_docs": 100000000,
+  "noise_length": {
+    "unit": "words",
+    "min": 8,
+    "max": 191,
+    "mean": 54.37804385846899
+  },
+  "created": "2026-09-26T10:42:55+00:00",
+  "faker_version": "40.39.0",
+  "locale": "en_US"
+}

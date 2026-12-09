@@ -1,0 +1,266 @@
+dataset,system,config,num_docs,total_bytes,retrieval_bytes,retrieval_bytes_per_doc,measured
+beir/msmarco/dev,bm25 (Terrier),,8841823,15288094073,1049731908,118.72,True
+beir/msmarco/dev,bm25 (Elasticsearch),,8841823,1140459189,1140459189,128.98,True
+beir/msmarco/dev,splade,,8841823,40160595145,13221930347,1495.39,True
+beir/msmarco/dev,dense gemma,"stored (fp32, all dims)",8841823,27231982867,27162359385,3072.03,True
+beir/msmarco/dev,dense gemma,"d=768, 16 bit",8841823,13581040128,13581040128,1536.0,False
+beir/msmarco/dev,dense gemma,"d=768, 1 bit",8841823,848815008,848815008,96.0,False
+beir/msmarco/dev,dense gemma,"d=512, 16 bit",8841823,9054026752,9054026752,1024.0,False
+beir/msmarco/dev,dense gemma,"d=512, 1 bit",8841823,565876672,565876672,64.0,False
+beir/msmarco/dev,dense gemma,"d=256, 16 bit",8841823,4527013376,4527013376,512.0,False
+beir/msmarco/dev,dense gemma,"d=256, 1 bit",8841823,282938336,282938336,32.0,False
+beir/msmarco/dev,dense gemma,"d=128, 16 bit",8841823,2263506688,2263506688,256.0,False
+beir/msmarco/dev,dense gemma,"d=128, 1 bit",8841823,141469168,141469168,16.0,False
+beir/msmarco/dev,dense jinav5,"stored (fp32, all dims)",8841823,27231982867,27162359385,3072.03,True
+beir/msmarco/dev,dense jinav5,"d=768, 16 bit",8841823,13581040128,13581040128,1536.0,False
+beir/msmarco/dev,dense jinav5,"d=768, 1 bit",8841823,848815008,848815008,96.0,False
+beir/msmarco/dev,dense jinav5,"d=512, 16 bit",8841823,9054026752,9054026752,1024.0,False
+beir/msmarco/dev,dense jinav5,"d=512, 1 bit",8841823,565876672,565876672,64.0,False
+beir/msmarco/dev,dense jinav5,"d=256, 16 bit",8841823,4527013376,4527013376,512.0,False
+beir/msmarco/dev,dense jinav5,"d=256, 1 bit",8841823,282938336,282938336,32.0,False
+beir/msmarco/dev,dense jinav5,"d=128, 16 bit",8841823,2263506688,2263506688,256.0,False
+beir/msmarco/dev,dense jinav5,"d=128, 1 bit",8841823,141469168,141469168,16.0,False
+beir/msmarco/dev,dense sbert,"stored (fp32, all dims)",8841823,27231982867,27162359385,3072.03,True
+beir/msmarco/dev,dense sbert,"d=768, 16 bit",8841823,13581040128,13581040128,1536.0,False
+beir/msmarco/dev,dense sbert,"d=768, 1 bit",8841823,848815008,848815008,96.0,False
+beir/msmarco/dev,dense sbert,"d=512, 16 bit",8841823,9054026752,9054026752,1024.0,False
+beir/msmarco/dev,dense sbert,"d=512, 1 bit",8841823,565876672,565876672,64.0,False
+beir/msmarco/dev,dense sbert,"d=256, 16 bit",8841823,4527013376,4527013376,512.0,False
+beir/msmarco/dev,dense sbert,"d=256, 1 bit",8841823,282938336,282938336,32.0,False
+beir/msmarco/dev,dense sbert,"d=128, 16 bit",8841823,2263506688,2263506688,256.0,False
+beir/msmarco/dev,dense sbert,"d=128, 1 bit",8841823,141469168,141469168,16.0,False
+core/document,bm25 (Terrier),,10000000,33076583691,9947651054,994.77,True
+core/document,bm25 (Elasticsearch),,10000000,30806960360,30806960360,3080.7,True
+core/document,splade,,10000000,51192632645,18193956339,1819.4,True
+core/document,dense gemma,"stored (fp32, all dims)",10000000,30974392432,30720315400,3072.03,True
+core/document,dense gemma,"d=768, 16 bit",10000000,15360000000,15360000000,1536.0,False
+core/document,dense gemma,"d=768, 1 bit",10000000,960000000,960000000,96.0,False
+core/document,dense gemma,"d=512, 16 bit",10000000,10240000000,10240000000,1024.0,False
+core/document,dense gemma,"d=512, 1 bit",10000000,640000000,640000000,64.0,False
+core/document,dense gemma,"d=256, 16 bit",10000000,5120000000,5120000000,512.0,False
+core/document,dense gemma,"d=256, 1 bit",10000000,320000000,320000000,32.0,False
+core/document,dense gemma,"d=128, 16 bit",10000000,2560000000,2560000000,256.0,False
+core/document,dense gemma,"d=128, 1 bit",10000000,160000000,160000000,16.0,False
+core/document,dense sbert,"stored (fp32, all dims)",10000000,30974392432,30720315400,3072.03,True
+core/document,dense sbert,"d=768, 16 bit",10000000,15360000000,15360000000,1536.0,False
+core/document,dense sbert,"d=768, 1 bit",10000000,960000000,960000000,96.0,False
+core/document,dense sbert,"d=512, 16 bit",10000000,10240000000,10240000000,1024.0,False
+core/document,dense sbert,"d=512, 1 bit",10000000,640000000,640000000,64.0,False
+core/document,dense sbert,"d=256, 16 bit",10000000,5120000000,5120000000,512.0,False
+core/document,dense sbert,"d=256, 1 bit",10000000,320000000,320000000,32.0,False
+core/document,dense sbert,"d=128, 16 bit",10000000,2560000000,2560000000,256.0,False
+core/document,dense sbert,"d=128, 1 bit",10000000,160000000,160000000,16.0,False
+core/passage,bm25 (Terrier),,100000000,174511999892,13923745718,139.24,True
+core/passage,bm25 (Elasticsearch),,100000000,12450673863,12450673863,124.51,True
+core/passage,splade,,100000000,488922059803,170816776375,1708.17,True
+core/passage,dense gemma,"stored (fp32, all dims)",100000000,310090228321,307203154000,3072.03,True
+core/passage,dense gemma,"d=768, 16 bit",100000000,153600000000,153600000000,1536.0,False
+core/passage,dense gemma,"d=768, 1 bit",100000000,9600000000,9600000000,96.0,False
+core/passage,dense gemma,"d=512, 16 bit",100000000,102400000000,102400000000,1024.0,False
+core/passage,dense gemma,"d=512, 1 bit",100000000,6400000000,6400000000,64.0,False
+core/passage,dense gemma,"d=256, 16 bit",100000000,51200000000,51200000000,512.0,False
+core/passage,dense gemma,"d=256, 1 bit",100000000,3200000000,3200000000,32.0,False
+core/passage,dense gemma,"d=128, 16 bit",100000000,25600000000,25600000000,256.0,False
+core/passage,dense gemma,"d=128, 1 bit",100000000,1600000000,1600000000,16.0,False
+core/passage,dense jinav5,"stored (fp32, all dims)",100000000,310090228321,307203154000,3072.03,True
+core/passage,dense jinav5,"d=768, 16 bit",100000000,153600000000,153600000000,1536.0,False
+core/passage,dense jinav5,"d=768, 1 bit",100000000,9600000000,9600000000,96.0,False
+core/passage,dense jinav5,"d=512, 16 bit",100000000,102400000000,102400000000,1024.0,False
+core/passage,dense jinav5,"d=512, 1 bit",100000000,6400000000,6400000000,64.0,False
+core/passage,dense jinav5,"d=256, 16 bit",100000000,51200000000,51200000000,512.0,False
+core/passage,dense jinav5,"d=256, 1 bit",100000000,3200000000,3200000000,32.0,False
+core/passage,dense jinav5,"d=128, 16 bit",100000000,25600000000,25600000000,256.0,False
+core/passage,dense jinav5,"d=128, 1 bit",100000000,1600000000,1600000000,16.0,False
+core/passage,dense sbert,"stored (fp32, all dims)",100000000,310090228321,307203154000,3072.03,True
+core/passage,dense sbert,"d=768, 16 bit",100000000,153600000000,153600000000,1536.0,False
+core/passage,dense sbert,"d=768, 1 bit",100000000,9600000000,9600000000,96.0,False
+core/passage,dense sbert,"d=512, 16 bit",100000000,102400000000,102400000000,1024.0,False
+core/passage,dense sbert,"d=512, 1 bit",100000000,6400000000,6400000000,64.0,False
+core/passage,dense sbert,"d=256, 16 bit",100000000,51200000000,51200000000,512.0,False
+core/passage,dense sbert,"d=256, 1 bit",100000000,3200000000,3200000000,32.0,False
+core/passage,dense sbert,"d=128, 16 bit",100000000,25600000000,25600000000,256.0,False
+core/passage,dense sbert,"d=128, 1 bit",100000000,1600000000,1600000000,16.0,False
+random-noise/beir_msmarco_dev/random-noise-faker,bm25 (Terrier),,100000000,174368798568,13678374688,136.78,True
+random-noise/beir_msmarco_dev/random-noise-faker,bm25 (Elasticsearch),,100000000,12097013305,12097013305,120.97,True
+random-noise/beir_msmarco_dev/random-noise-faker,splade,,100000000,596320980811,220309676684,2203.1,True
+random-noise/beir_msmarco_dev/random-noise-faker,dense gemma,"stored (fp32, all dims)",100000000,309791908826,307203154000,3072.03,True
+random-noise/beir_msmarco_dev/random-noise-faker,dense gemma,"d=768, 16 bit",100000000,153600000000,153600000000,1536.0,False
+random-noise/beir_msmarco_dev/random-noise-faker,dense gemma,"d=768, 1 bit",100000000,9600000000,9600000000,96.0,False
+random-noise/beir_msmarco_dev/random-noise-faker,dense gemma,"d=512, 16 bit",100000000,102400000000,102400000000,1024.0,False
+random-noise/beir_msmarco_dev/random-noise-faker,dense gemma,"d=512, 1 bit",100000000,6400000000,6400000000,64.0,False
+random-noise/beir_msmarco_dev/random-noise-faker,dense gemma,"d=256, 16 bit",100000000,51200000000,51200000000,512.0,False
+random-noise/beir_msmarco_dev/random-noise-faker,dense gemma,"d=256, 1 bit",100000000,3200000000,3200000000,32.0,False
+random-noise/beir_msmarco_dev/random-noise-faker,dense gemma,"d=128, 16 bit",100000000,25600000000,25600000000,256.0,False
+random-noise/beir_msmarco_dev/random-noise-faker,dense gemma,"d=128, 1 bit",100000000,1600000000,1600000000,16.0,False
+random-noise/beir_msmarco_dev/random-noise-faker,dense jinav5,"stored (fp32, all dims)",100000000,309791908826,307203154000,3072.03,True
+random-noise/beir_msmarco_dev/random-noise-faker,dense jinav5,"d=768, 16 bit",100000000,153600000000,153600000000,1536.0,False
+random-noise/beir_msmarco_dev/random-noise-faker,dense jinav5,"d=768, 1 bit",100000000,9600000000,9600000000,96.0,False
+random-noise/beir_msmarco_dev/random-noise-faker,dense jinav5,"d=512, 16 bit",100000000,102400000000,102400000000,1024.0,False
+random-noise/beir_msmarco_dev/random-noise-faker,dense jinav5,"d=512, 1 bit",100000000,6400000000,6400000000,64.0,False
+random-noise/beir_msmarco_dev/random-noise-faker,dense jinav5,"d=256, 16 bit",100000000,51200000000,51200000000,512.0,False
+random-noise/beir_msmarco_dev/random-noise-faker,dense jinav5,"d=256, 1 bit",100000000,3200000000,3200000000,32.0,False
+random-noise/beir_msmarco_dev/random-noise-faker,dense jinav5,"d=128, 16 bit",100000000,25600000000,25600000000,256.0,False
+random-noise/beir_msmarco_dev/random-noise-faker,dense jinav5,"d=128, 1 bit",100000000,1600000000,1600000000,16.0,False
+random-noise/beir_msmarco_dev/random-noise-faker,dense sbert,"stored (fp32, all dims)",100000000,309791908826,307203154000,3072.03,True
+random-noise/beir_msmarco_dev/random-noise-faker,dense sbert,"d=768, 16 bit",100000000,153600000000,153600000000,1536.0,False
+random-noise/beir_msmarco_dev/random-noise-faker,dense sbert,"d=768, 1 bit",100000000,9600000000,9600000000,96.0,False
+random-noise/beir_msmarco_dev/random-noise-faker,dense sbert,"d=512, 16 bit",100000000,102400000000,102400000000,1024.0,False
+random-noise/beir_msmarco_dev/random-noise-faker,dense sbert,"d=512, 1 bit",100000000,6400000000,6400000000,64.0,False
+random-noise/beir_msmarco_dev/random-noise-faker,dense sbert,"d=256, 16 bit",100000000,51200000000,51200000000,512.0,False
+random-noise/beir_msmarco_dev/random-noise-faker,dense sbert,"d=256, 1 bit",100000000,3200000000,3200000000,32.0,False
+random-noise/beir_msmarco_dev/random-noise-faker,dense sbert,"d=128, 16 bit",100000000,25600000000,25600000000,256.0,False
+random-noise/beir_msmarco_dev/random-noise-faker,dense sbert,"d=128, 1 bit",100000000,1600000000,1600000000,16.0,False
+random-noise/beir_msmarco_dev/random-noise-faker-43,bm25 (Terrier),,100000000,174368146113,13678244949,136.78,True
+random-noise/beir_msmarco_dev/random-noise-faker-43,dense gemma,"stored (fp32, all dims)",100000000,309791908826,307203154000,3072.03,True
+random-noise/beir_msmarco_dev/random-noise-faker-43,dense gemma,"d=768, 16 bit",100000000,153600000000,153600000000,1536.0,False
+random-noise/beir_msmarco_dev/random-noise-faker-43,dense gemma,"d=768, 1 bit",100000000,9600000000,9600000000,96.0,False
+random-noise/beir_msmarco_dev/random-noise-faker-43,dense gemma,"d=512, 16 bit",100000000,102400000000,102400000000,1024.0,False
+random-noise/beir_msmarco_dev/random-noise-faker-43,dense gemma,"d=512, 1 bit",100000000,6400000000,6400000000,64.0,False
+random-noise/beir_msmarco_dev/random-noise-faker-43,dense gemma,"d=256, 16 bit",100000000,51200000000,51200000000,512.0,False
+random-noise/beir_msmarco_dev/random-noise-faker-43,dense gemma,"d=256, 1 bit",100000000,3200000000,3200000000,32.0,False
+random-noise/beir_msmarco_dev/random-noise-faker-43,dense gemma,"d=128, 16 bit",100000000,25600000000,25600000000,256.0,False
+random-noise/beir_msmarco_dev/random-noise-faker-43,dense gemma,"d=128, 1 bit",100000000,1600000000,1600000000,16.0,False
+random-noise/beir_msmarco_dev/random-noise-faker-43,dense jinav5,"stored (fp32, all dims)",100000000,309791908826,307203154000,3072.03,True
+random-noise/beir_msmarco_dev/random-noise-faker-43,dense jinav5,"d=768, 16 bit",100000000,153600000000,153600000000,1536.0,False
+random-noise/beir_msmarco_dev/random-noise-faker-43,dense jinav5,"d=768, 1 bit",100000000,9600000000,9600000000,96.0,False
+random-noise/beir_msmarco_dev/random-noise-faker-43,dense jinav5,"d=512, 16 bit",100000000,102400000000,102400000000,1024.0,False
+random-noise/beir_msmarco_dev/random-noise-faker-43,dense jinav5,"d=512, 1 bit",100000000,6400000000,6400000000,64.0,False
+random-noise/beir_msmarco_dev/random-noise-faker-43,dense jinav5,"d=256, 16 bit",100000000,51200000000,51200000000,512.0,False
+random-noise/beir_msmarco_dev/random-noise-faker-43,dense jinav5,"d=256, 1 bit",100000000,3200000000,3200000000,32.0,False
+random-noise/beir_msmarco_dev/random-noise-faker-43,dense jinav5,"d=128, 16 bit",100000000,25600000000,25600000000,256.0,False
+random-noise/beir_msmarco_dev/random-noise-faker-43,dense jinav5,"d=128, 1 bit",100000000,1600000000,1600000000,16.0,False
+random-noise/beir_msmarco_dev/random-noise-faker-43,dense sbert,"stored (fp32, all dims)",100000000,309791908826,307203154000,3072.03,True
+random-noise/beir_msmarco_dev/random-noise-faker-43,dense sbert,"d=768, 16 bit",100000000,153600000000,153600000000,1536.0,False
+random-noise/beir_msmarco_dev/random-noise-faker-43,dense sbert,"d=768, 1 bit",100000000,9600000000,9600000000,96.0,False
+random-noise/beir_msmarco_dev/random-noise-faker-43,dense sbert,"d=512, 16 bit",100000000,102400000000,102400000000,1024.0,False
+random-noise/beir_msmarco_dev/random-noise-faker-43,dense sbert,"d=512, 1 bit",100000000,6400000000,6400000000,64.0,False
+random-noise/beir_msmarco_dev/random-noise-faker-43,dense sbert,"d=256, 16 bit",100000000,51200000000,51200000000,512.0,False
+random-noise/beir_msmarco_dev/random-noise-faker-43,dense sbert,"d=256, 1 bit",100000000,3200000000,3200000000,32.0,False
+random-noise/beir_msmarco_dev/random-noise-faker-43,dense sbert,"d=128, 16 bit",100000000,25600000000,25600000000,256.0,False
+random-noise/beir_msmarco_dev/random-noise-faker-43,dense sbert,"d=128, 1 bit",100000000,1600000000,1600000000,16.0,False
+random-noise/beir_msmarco_dev/random-noise-faker-44,bm25 (Elasticsearch),,100000000,12092974072,12092974072,120.93,True
+random-noise/beir_msmarco_dev/random-noise-faker-44,dense gemma,"stored (fp32, all dims)",100000000,309791908826,307203154000,3072.03,True
+random-noise/beir_msmarco_dev/random-noise-faker-44,dense gemma,"d=768, 16 bit",100000000,153600000000,153600000000,1536.0,False
+random-noise/beir_msmarco_dev/random-noise-faker-44,dense gemma,"d=768, 1 bit",100000000,9600000000,9600000000,96.0,False
+random-noise/beir_msmarco_dev/random-noise-faker-44,dense gemma,"d=512, 16 bit",100000000,102400000000,102400000000,1024.0,False
+random-noise/beir_msmarco_dev/random-noise-faker-44,dense gemma,"d=512, 1 bit",100000000,6400000000,6400000000,64.0,False
+random-noise/beir_msmarco_dev/random-noise-faker-44,dense gemma,"d=256, 16 bit",100000000,51200000000,51200000000,512.0,False
+random-noise/beir_msmarco_dev/random-noise-faker-44,dense gemma,"d=256, 1 bit",100000000,3200000000,3200000000,32.0,False
+random-noise/beir_msmarco_dev/random-noise-faker-44,dense gemma,"d=128, 16 bit",100000000,25600000000,25600000000,256.0,False
+random-noise/beir_msmarco_dev/random-noise-faker-44,dense gemma,"d=128, 1 bit",100000000,1600000000,1600000000,16.0,False
+random-noise/beir_msmarco_dev/random-noise-faker-44,dense jinav5,"stored (fp32, all dims)",100000000,309791908826,307203154000,3072.03,True
+random-noise/beir_msmarco_dev/random-noise-faker-44,dense jinav5,"d=768, 16 bit",100000000,153600000000,153600000000,1536.0,False
+random-noise/beir_msmarco_dev/random-noise-faker-44,dense jinav5,"d=768, 1 bit",100000000,9600000000,9600000000,96.0,False
+random-noise/beir_msmarco_dev/random-noise-faker-44,dense jinav5,"d=512, 16 bit",100000000,102400000000,102400000000,1024.0,False
+random-noise/beir_msmarco_dev/random-noise-faker-44,dense jinav5,"d=512, 1 bit",100000000,6400000000,6400000000,64.0,False
+random-noise/beir_msmarco_dev/random-noise-faker-44,dense jinav5,"d=256, 16 bit",100000000,51200000000,51200000000,512.0,False
+random-noise/beir_msmarco_dev/random-noise-faker-44,dense jinav5,"d=256, 1 bit",100000000,3200000000,3200000000,32.0,False
+random-noise/beir_msmarco_dev/random-noise-faker-44,dense jinav5,"d=128, 16 bit",100000000,25600000000,25600000000,256.0,False
+random-noise/beir_msmarco_dev/random-noise-faker-44,dense jinav5,"d=128, 1 bit",100000000,1600000000,1600000000,16.0,False
+random-noise/beir_msmarco_dev/random-noise-faker-44,dense sbert,"stored (fp32, all dims)",100000000,309791908826,307203154000,3072.03,True
+random-noise/beir_msmarco_dev/random-noise-faker-44,dense sbert,"d=768, 16 bit",100000000,153600000000,153600000000,1536.0,False
+random-noise/beir_msmarco_dev/random-noise-faker-44,dense sbert,"d=768, 1 bit",100000000,9600000000,9600000000,96.0,False
+random-noise/beir_msmarco_dev/random-noise-faker-44,dense sbert,"d=512, 16 bit",100000000,102400000000,102400000000,1024.0,False
+random-noise/beir_msmarco_dev/random-noise-faker-44,dense sbert,"d=512, 1 bit",100000000,6400000000,6400000000,64.0,False
+random-noise/beir_msmarco_dev/random-noise-faker-44,dense sbert,"d=256, 16 bit",100000000,51200000000,51200000000,512.0,False
+random-noise/beir_msmarco_dev/random-noise-faker-44,dense sbert,"d=256, 1 bit",100000000,3200000000,3200000000,32.0,False
+random-noise/beir_msmarco_dev/random-noise-faker-44,dense sbert,"d=128, 16 bit",100000000,25600000000,25600000000,256.0,False
+random-noise/beir_msmarco_dev/random-noise-faker-44,dense sbert,"d=128, 1 bit",100000000,1600000000,1600000000,16.0,False
+random-noise/beir_msmarco_dev/random-noise-reimers,bm25 (Terrier),,100000000,180074507200,24401298305,244.01,True
+random-noise/beir_msmarco_dev/random-noise-reimers,bm25 (Elasticsearch),,100000000,8805111775,8805111775,88.05,True
+random-noise/beir_msmarco_dev/random-noise-reimers,splade,,100000000,307145133476,76686483243,766.86,True
+random-noise/beir_msmarco_dev/random-noise-reimers,dense gemma,"stored (fp32, all dims)",100000000,309791908826,307203154000,3072.03,True
+random-noise/beir_msmarco_dev/random-noise-reimers,dense gemma,"d=768, 16 bit",100000000,153600000000,153600000000,1536.0,False
+random-noise/beir_msmarco_dev/random-noise-reimers,dense gemma,"d=768, 1 bit",100000000,9600000000,9600000000,96.0,False
+random-noise/beir_msmarco_dev/random-noise-reimers,dense gemma,"d=512, 16 bit",100000000,102400000000,102400000000,1024.0,False
+random-noise/beir_msmarco_dev/random-noise-reimers,dense gemma,"d=512, 1 bit",100000000,6400000000,6400000000,64.0,False
+random-noise/beir_msmarco_dev/random-noise-reimers,dense gemma,"d=256, 16 bit",100000000,51200000000,51200000000,512.0,False
+random-noise/beir_msmarco_dev/random-noise-reimers,dense gemma,"d=256, 1 bit",100000000,3200000000,3200000000,32.0,False
+random-noise/beir_msmarco_dev/random-noise-reimers,dense gemma,"d=128, 16 bit",100000000,25600000000,25600000000,256.0,False
+random-noise/beir_msmarco_dev/random-noise-reimers,dense gemma,"d=128, 1 bit",100000000,1600000000,1600000000,16.0,False
+random-noise/beir_msmarco_dev/random-noise-reimers,dense jinav5,"stored (fp32, all dims)",100000000,309791908826,307203154000,3072.03,True
+random-noise/beir_msmarco_dev/random-noise-reimers,dense jinav5,"d=768, 16 bit",100000000,153600000000,153600000000,1536.0,False
+random-noise/beir_msmarco_dev/random-noise-reimers,dense jinav5,"d=768, 1 bit",100000000,9600000000,9600000000,96.0,False
+random-noise/beir_msmarco_dev/random-noise-reimers,dense jinav5,"d=512, 16 bit",100000000,102400000000,102400000000,1024.0,False
+random-noise/beir_msmarco_dev/random-noise-reimers,dense jinav5,"d=512, 1 bit",100000000,6400000000,6400000000,64.0,False
+random-noise/beir_msmarco_dev/random-noise-reimers,dense jinav5,"d=256, 16 bit",100000000,51200000000,51200000000,512.0,False
+random-noise/beir_msmarco_dev/random-noise-reimers,dense jinav5,"d=256, 1 bit",100000000,3200000000,3200000000,32.0,False
+random-noise/beir_msmarco_dev/random-noise-reimers,dense jinav5,"d=128, 16 bit",100000000,25600000000,25600000000,256.0,False
+random-noise/beir_msmarco_dev/random-noise-reimers,dense jinav5,"d=128, 1 bit",100000000,1600000000,1600000000,16.0,False
+random-noise/beir_msmarco_dev/random-noise-reimers,dense sbert,"stored (fp32, all dims)",100000000,309791908826,307203154000,3072.03,True
+random-noise/beir_msmarco_dev/random-noise-reimers,dense sbert,"d=768, 16 bit",100000000,153600000000,153600000000,1536.0,False
+random-noise/beir_msmarco_dev/random-noise-reimers,dense sbert,"d=768, 1 bit",100000000,9600000000,9600000000,96.0,False
+random-noise/beir_msmarco_dev/random-noise-reimers,dense sbert,"d=512, 16 bit",100000000,102400000000,102400000000,1024.0,False
+random-noise/beir_msmarco_dev/random-noise-reimers,dense sbert,"d=512, 1 bit",100000000,6400000000,6400000000,64.0,False
+random-noise/beir_msmarco_dev/random-noise-reimers,dense sbert,"d=256, 16 bit",100000000,51200000000,51200000000,512.0,False
+random-noise/beir_msmarco_dev/random-noise-reimers,dense sbert,"d=256, 1 bit",100000000,3200000000,3200000000,32.0,False
+random-noise/beir_msmarco_dev/random-noise-reimers,dense sbert,"d=128, 16 bit",100000000,25600000000,25600000000,256.0,False
+random-noise/beir_msmarco_dev/random-noise-reimers,dense sbert,"d=128, 1 bit",100000000,1600000000,1600000000,16.0,False
+random-noise/beir_msmarco_dev/random-noise-reimers-no-query-words,bm25 (Terrier),,100000000,178975798044,23434109681,234.34,True
+random-noise/beir_msmarco_dev/random-noise-reimers-no-query-words,bm25 (Elasticsearch),,100000000,8600884067,8600884067,86.01,True
+random-noise/beir_msmarco_dev/random-noise-reimers-no-query-words,dense sbert,"stored (fp32, all dims)",100000000,309812967653,307203154000,3072.03,True
+random-noise/beir_msmarco_dev/random-noise-reimers-no-query-words,dense sbert,"d=768, 16 bit",100000000,153600000000,153600000000,1536.0,False
+random-noise/beir_msmarco_dev/random-noise-reimers-no-query-words,dense sbert,"d=768, 1 bit",100000000,9600000000,9600000000,96.0,False
+random-noise/beir_msmarco_dev/random-noise-reimers-no-query-words,dense sbert,"d=512, 16 bit",100000000,102400000000,102400000000,1024.0,False
+random-noise/beir_msmarco_dev/random-noise-reimers-no-query-words,dense sbert,"d=512, 1 bit",100000000,6400000000,6400000000,64.0,False
+random-noise/beir_msmarco_dev/random-noise-reimers-no-query-words,dense sbert,"d=256, 16 bit",100000000,51200000000,51200000000,512.0,False
+random-noise/beir_msmarco_dev/random-noise-reimers-no-query-words,dense sbert,"d=256, 1 bit",100000000,3200000000,3200000000,32.0,False
+random-noise/beir_msmarco_dev/random-noise-reimers-no-query-words,dense sbert,"d=128, 16 bit",100000000,25600000000,25600000000,256.0,False
+random-noise/beir_msmarco_dev/random-noise-reimers-no-query-words,dense sbert,"d=128, 1 bit",100000000,1600000000,1600000000,16.0,False
+random-noise/beir_msmarco_dev/random-noise-reimers-no-query-words-43,bm25 (Terrier),,100000000,178976715105,23435745390,234.36,True
+random-noise/beir_msmarco_dev/random-noise-reimers-no-query-words-43,splade,,100000000,302683575297,74695046950,746.95,True
+random-noise/beir_msmarco_dev/random-noise-reimers-no-query-words-43,dense gemma,"stored (fp32, all dims)",100000000,309812957197,307203154000,3072.03,True
+random-noise/beir_msmarco_dev/random-noise-reimers-no-query-words-43,dense gemma,"d=768, 16 bit",100000000,153600000000,153600000000,1536.0,False
+random-noise/beir_msmarco_dev/random-noise-reimers-no-query-words-43,dense gemma,"d=768, 1 bit",100000000,9600000000,9600000000,96.0,False
+random-noise/beir_msmarco_dev/random-noise-reimers-no-query-words-43,dense gemma,"d=512, 16 bit",100000000,102400000000,102400000000,1024.0,False
+random-noise/beir_msmarco_dev/random-noise-reimers-no-query-words-43,dense gemma,"d=512, 1 bit",100000000,6400000000,6400000000,64.0,False
+random-noise/beir_msmarco_dev/random-noise-reimers-no-query-words-43,dense gemma,"d=256, 16 bit",100000000,51200000000,51200000000,512.0,False
+random-noise/beir_msmarco_dev/random-noise-reimers-no-query-words-43,dense gemma,"d=256, 1 bit",100000000,3200000000,3200000000,32.0,False
+random-noise/beir_msmarco_dev/random-noise-reimers-no-query-words-43,dense gemma,"d=128, 16 bit",100000000,25600000000,25600000000,256.0,False
+random-noise/beir_msmarco_dev/random-noise-reimers-no-query-words-43,dense gemma,"d=128, 1 bit",100000000,1600000000,1600000000,16.0,False
+random-noise/beir_msmarco_dev/random-noise-reimers-no-query-words-43,dense jinav5,"stored (fp32, all dims)",100000000,309812957197,307203154000,3072.03,True
+random-noise/beir_msmarco_dev/random-noise-reimers-no-query-words-43,dense jinav5,"d=768, 16 bit",100000000,153600000000,153600000000,1536.0,False
+random-noise/beir_msmarco_dev/random-noise-reimers-no-query-words-43,dense jinav5,"d=768, 1 bit",100000000,9600000000,9600000000,96.0,False
+random-noise/beir_msmarco_dev/random-noise-reimers-no-query-words-43,dense jinav5,"d=512, 16 bit",100000000,102400000000,102400000000,1024.0,False
+random-noise/beir_msmarco_dev/random-noise-reimers-no-query-words-43,dense jinav5,"d=512, 1 bit",100000000,6400000000,6400000000,64.0,False
+random-noise/beir_msmarco_dev/random-noise-reimers-no-query-words-43,dense jinav5,"d=256, 16 bit",100000000,51200000000,51200000000,512.0,False
+random-noise/beir_msmarco_dev/random-noise-reimers-no-query-words-43,dense jinav5,"d=256, 1 bit",100000000,3200000000,3200000000,32.0,False
+random-noise/beir_msmarco_dev/random-noise-reimers-no-query-words-43,dense jinav5,"d=128, 16 bit",100000000,25600000000,25600000000,256.0,False
+random-noise/beir_msmarco_dev/random-noise-reimers-no-query-words-43,dense jinav5,"d=128, 1 bit",100000000,1600000000,1600000000,16.0,False
+random-noise/beir_msmarco_dev/random-noise-reimers-no-query-words-43,dense sbert,"stored (fp32, all dims)",100000000,309812957197,307203154000,3072.03,True
+random-noise/beir_msmarco_dev/random-noise-reimers-no-query-words-43,dense sbert,"d=768, 16 bit",100000000,153600000000,153600000000,1536.0,False
+random-noise/beir_msmarco_dev/random-noise-reimers-no-query-words-43,dense sbert,"d=768, 1 bit",100000000,9600000000,9600000000,96.0,False
+random-noise/beir_msmarco_dev/random-noise-reimers-no-query-words-43,dense sbert,"d=512, 16 bit",100000000,102400000000,102400000000,1024.0,False
+random-noise/beir_msmarco_dev/random-noise-reimers-no-query-words-43,dense sbert,"d=512, 1 bit",100000000,6400000000,6400000000,64.0,False
+random-noise/beir_msmarco_dev/random-noise-reimers-no-query-words-43,dense sbert,"d=256, 16 bit",100000000,51200000000,51200000000,512.0,False
+random-noise/beir_msmarco_dev/random-noise-reimers-no-query-words-43,dense sbert,"d=256, 1 bit",100000000,3200000000,3200000000,32.0,False
+random-noise/beir_msmarco_dev/random-noise-reimers-no-query-words-43,dense sbert,"d=128, 16 bit",100000000,25600000000,25600000000,256.0,False
+random-noise/beir_msmarco_dev/random-noise-reimers-no-query-words-43,dense sbert,"d=128, 1 bit",100000000,1600000000,1600000000,16.0,False
+random-noise/beir_msmarco_dev/random-noise-reimers-no-query-words-44,splade,,100000000,302665122741,74690442632,746.9,True
+random-noise/beir_msmarco_dev/random-noise-reimers-no-query-words-44,dense gemma,"stored (fp32, all dims)",100000000,309812970868,307203154000,3072.03,True
+random-noise/beir_msmarco_dev/random-noise-reimers-no-query-words-44,dense gemma,"d=768, 16 bit",100000000,153600000000,153600000000,1536.0,False
+random-noise/beir_msmarco_dev/random-noise-reimers-no-query-words-44,dense gemma,"d=768, 1 bit",100000000,9600000000,9600000000,96.0,False
+random-noise/beir_msmarco_dev/random-noise-reimers-no-query-words-44,dense gemma,"d=512, 16 bit",100000000,102400000000,102400000000,1024.0,False
+random-noise/beir_msmarco_dev/random-noise-reimers-no-query-words-44,dense gemma,"d=512, 1 bit",100000000,6400000000,6400000000,64.0,False
+random-noise/beir_msmarco_dev/random-noise-reimers-no-query-words-44,dense gemma,"d=256, 16 bit",100000000,51200000000,51200000000,512.0,False
+random-noise/beir_msmarco_dev/random-noise-reimers-no-query-words-44,dense gemma,"d=256, 1 bit",100000000,3200000000,3200000000,32.0,False
+random-noise/beir_msmarco_dev/random-noise-reimers-no-query-words-44,dense gemma,"d=128, 16 bit",100000000,25600000000,25600000000,256.0,False
+random-noise/beir_msmarco_dev/random-noise-reimers-no-query-words-44,dense gemma,"d=128, 1 bit",100000000,1600000000,1600000000,16.0,False
+random-noise/beir_msmarco_dev/random-noise-reimers-no-query-words-44,dense jinav5,"stored (fp32, all dims)",100000000,309812970868,307203154000,3072.03,True
+random-noise/beir_msmarco_dev/random-noise-reimers-no-query-words-44,dense jinav5,"d=768, 16 bit",100000000,153600000000,153600000000,1536.0,False
+random-noise/beir_msmarco_dev/random-noise-reimers-no-query-words-44,dense jinav5,"d=768, 1 bit",100000000,9600000000,9600000000,96.0,False
+random-noise/beir_msmarco_dev/random-noise-reimers-no-query-words-44,dense jinav5,"d=512, 16 bit",100000000,102400000000,102400000000,1024.0,False
+random-noise/beir_msmarco_dev/random-noise-reimers-no-query-words-44,dense jinav5,"d=512, 1 bit",100000000,6400000000,6400000000,64.0,False
+random-noise/beir_msmarco_dev/random-noise-reimers-no-query-words-44,dense jinav5,"d=256, 16 bit",100000000,51200000000,51200000000,512.0,False
+random-noise/beir_msmarco_dev/random-noise-reimers-no-query-words-44,dense jinav5,"d=256, 1 bit",100000000,3200000000,3200000000,32.0,False
+random-noise/beir_msmarco_dev/random-noise-reimers-no-query-words-44,dense jinav5,"d=128, 16 bit",100000000,25600000000,25600000000,256.0,False
+random-noise/beir_msmarco_dev/random-noise-reimers-no-query-words-44,dense jinav5,"d=128, 1 bit",100000000,1600000000,1600000000,16.0,False
+random-noise/beir_msmarco_dev/random-noise-reimers-no-query-words-44,dense sbert,"stored (fp32, all dims)",100000000,309812970868,307203154000,3072.03,True
+random-noise/beir_msmarco_dev/random-noise-reimers-no-query-words-44,dense sbert,"d=768, 16 bit",100000000,153600000000,153600000000,1536.0,False
+random-noise/beir_msmarco_dev/random-noise-reimers-no-query-words-44,dense sbert,"d=768, 1 bit",100000000,9600000000,9600000000,96.0,False
+random-noise/beir_msmarco_dev/random-noise-reimers-no-query-words-44,dense sbert,"d=512, 16 bit",100000000,102400000000,102400000000,1024.0,False
+random-noise/beir_msmarco_dev/random-noise-reimers-no-query-words-44,dense sbert,"d=512, 1 bit",100000000,6400000000,6400000000,64.0,False
+random-noise/beir_msmarco_dev/random-noise-reimers-no-query-words-44,dense sbert,"d=256, 16 bit",100000000,51200000000,51200000000,512.0,False
+random-noise/beir_msmarco_dev/random-noise-reimers-no-query-words-44,dense sbert,"d=256, 1 bit",100000000,3200000000,3200000000,32.0,False
+random-noise/beir_msmarco_dev/random-noise-reimers-no-query-words-44,dense sbert,"d=128, 16 bit",100000000,25600000000,25600000000,256.0,False
+random-noise/beir_msmarco_dev/random-noise-reimers-no-query-words-44,dense sbert,"d=128, 1 bit",100000000,1600000000,1600000000,16.0,False

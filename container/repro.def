@@ -1,0 +1,44 @@
+Bootstrap: docker
+From: python:3.13-slim-trixie
+
+%files
+    pyproject.toml /opt/repro/pyproject.toml
+    poetry.lock /opt/repro/poetry.lock
+    README.md /opt/repro/README.md
+    src /opt/repro/src
+
+%post
+    export DEBIAN_FRONTEND=noninteractive
+    apt-get update
+    # openjdk is required by python-terrier, which drives a JVM (Terrier) under the hood
+    apt-get install -y --no-install-recommends openjdk-21-jre-headless git
+    rm -rf /var/lib/apt/lists/*
+
+    pip install --no-cache-dir --upgrade pip poetry
+
+    cd /opt/repro
+    poetry config virtualenvs.create false
+    poetry install --no-interaction --no-ansi
+
+%environment
+    # Resolved at container start so it doesn't depend on a hardcoded architecture path
+    export JAVA_HOME="$(dirname "$(dirname "$(readlink -f "$(command -v java)")")")"
+    export PYTHONUNBUFFERED=1
+    export LC_ALL=C.UTF-8
+    export LANG=C.UTF-8
+
+%runscript
+    exec repro "$@"
+
+%labels
+    Project repro-large-index-sizes
+
+%help
+    Apptainer image for the repro-large-index-sizes project.
+
+    Build (needs fakeroot or root privileges, typically on a login node or your own machine):
+        apptainer build --fakeroot repro.sif repro.def
+
+    Run it through slurm/repro.sh or the slurm/*.interactive.sh scripts, which set the storage environment
+    variables (IR_DATASETS_HOME, HF_HOME, EMBED_FOLDER, RESULTS_FOLDER, BULK_STORAGE_PATH, RUNS_FOLDER,
+    POOLS_FOLDER, RANDOM_NOISE_FOLDER; see slurm/env.sh). GPU commands need --nv.

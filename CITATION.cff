@@ -1,0 +1,43 @@
+cff-version: 1.2.0
+message: "If you use this code or these results, please cite the paper."
+title: "Code and results of \"Revisiting Dense Information Retrieval for Large Index Sizes\""
+type: software
+license: MIT
+repository-code: "https://github.com/AAIRE-Agents-AI-and-Retrieval/ecir2027-curse-dense-retrieval"
+authors:
+  - family-names: Dinzinger
+    given-names: Michael
+    affiliation: University of Passau
+  - family-names: Caspari
+    given-names: Laura
+    affiliation: University of Passau
+  - family-names: Ghosh Dastidar
+    given-names: Kanishka
+    affiliation: Interdisciplinary Transformation University Austria
+  - family-names: Mitrović
+    given-names: Jelena
+    affiliation: University of Passau
+  - family-names: Granitzer
+    given-names: Michael
+    affiliation: "University of Passau; Interdisciplinary Transformation University Austria"
+preferred-citation:
+  type: conference-paper
+  title: "Revisiting Dense Information Retrieval for Large Index Sizes"
+  authors:
+    - family-names: Dinzinger
+      given-names: Michael
+    - family-names: Caspari
+      given-names: Laura
+    - family-names: Ghosh Dastidar
+      given-names: Kanishka
+    - family-names: Mitrović
+      given-names: Jelena
+    - family-names: Granitzer
+      given-names: Michael
+  collection-title: "Advances in Information Retrieval -- 49th European Conference on Information Retrieval, ECIR 2027"
+  collection-type: proceedings
+  conference:
+    name: "49th European Conference on Information Retrieval (ECIR 2027)"
+  publisher:
+    name: Springer
+  year: 2027

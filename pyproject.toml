@@ -1,0 +1,35 @@
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
+
+[tool.poetry]
+name = "repro-large-index-sizes"
+version = "1.0.0"
+description = "Code for the paper \"Revisiting Dense Information Retrieval for Large Index Sizes\" (ECIR 2027 reproducibility track)."
+authors = [
+    "Michael Dinzinger",
+]
+readme = "README.md"
+license = "MIT"
+packages = [
+    {include = "repro", from = "src"}
+]
+
+[tool.poetry.dependencies]
+python = ">=3.10,<3.14"
+click = "^8.2.1"
+pyterrier = {version = "^1.1", extras = ["all"]}
+pyterrier-dr = "^0.8.0"
+pyterrier-splade = "^0.1.0"
+sentence-transformers = "5.3.0"
+# The versions the paper's results were produced with (formerly pinned indirectly).
+torch = "2.11.0"
+transformers = "5.3.0"
+peft = "^0.21.0"
+faker = "^40.39.0"
+# Energy measurement (repro.energy): NVML's GPU energy counters, and process CPU time/memory.
+nvidia-ml-py = ">=12"
+psutil = ">=5.9"
+
+[tool.poetry.scripts]
+repro = "repro.repro:main"
